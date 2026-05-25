@@ -1,0 +1,37 @@
+{
+  "name": "Office Smart - PHP Dev",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "php",
+  "workspaceFolder": "/var/www/html",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "bmewburn.vscode-intelephense-client",
+        "formulahendry.auto-close-tag",
+        "esbenp.prettier-vscode",
+        "cweijan.vscode-mysql-client2",
+        "mhutchie.git-graph",
+        "PKief.material-icon-theme",
+        "usernamehw.errorlens"
+      ],
+      "settings": {
+        "php.validate.enable": true,
+        "php.suggest.basic": false,
+        "editor.formatOnSave": true,
+        "editor.tabSize": 2,
+        "files.associations": {
+          "*.php": "php"
+        }
+      }
+    }
+  },
+
+  "forwardPorts": [8080, 3307],
+  "portsAttributes": {
+    "8080": { "label": "Web App (PHP)" },
+    "3307": { "label": "MySQL Database" }
+  },
+
+  "postStartCommand": "echo '✅ Container ready! Buka http://localhost:8080'"
+}

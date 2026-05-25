@@ -1,0 +1,31 @@
+# ========================
+# DOCKER
+# ========================
+mysql_data/
+docker-data/
+
+# ========================
+# OS FILES
+# ========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ========================
+# VS CODE
+# ========================
+.vscode/settings.json
+
+# ========================
+# PHP / LOG
+# ========================
+*.log
+error_log
+/vendor/
+
+# ========================
+# ENV / SECRETS (JANGAN diupload ke GitHub!)
+# ========================
+.env
+.env.local
+config/database.local.php

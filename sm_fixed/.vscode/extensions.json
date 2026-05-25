@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "bmewburn.vscode-intelephense-client",
+    "cweijan.vscode-mysql-client2",
+    "ms-vscode-remote.remote-containers",
+    "esbenp.prettier-vscode",
+    "PKief.material-icon-theme"
+  ]
+}

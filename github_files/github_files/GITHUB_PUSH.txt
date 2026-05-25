@@ -1,0 +1,49 @@
+# 📤 PANDUAN PUSH KE GITHUB
+# Jalankan perintah ini satu per satu di Terminal / Command Prompt
+# Pastikan sudah berada di dalam folder sm_fixed (yang berisi index.php, docker-compose.yml, dll)
+
+# ============================================================
+# LANGKAH 1 — Install Git (kalau belum ada)
+# Download di: https://git-scm.com/download/win
+# Setelah install, restart terminal lalu lanjut ke langkah 2
+# ============================================================
+
+# ============================================================
+# LANGKAH 2 — Buat akun & repository GitHub
+# 1. Buka https://github.com
+# 2. Daftar / Login
+# 3. Klik tombol "+" > "New repository"
+# 4. Nama repo: sm_fixed
+# 5. Pilih: Public atau Private
+# 6. JANGAN centang "Add README" (kita sudah punya)
+# 7. Klik "Create repository"
+# 8. Copy URL repo Anda, contoh: https://github.com/namaAnda/sm_fixed.git
+# ============================================================
+
+# ============================================================
+# LANGKAH 3 — Jalankan perintah berikut di terminal
+# (ganti "namaAnda" dengan username GitHub Anda)
+# ============================================================
+
+git init
+git add .
+git commit -m "first commit: Office Smart PHP Docker"
+git branch -M main
+git remote add origin https://github.com/namaAnda/sm_fixed.git
+git push -u origin main
+
+# ============================================================
+# LANGKAH 4 — Selesai!
+# Buka browser ke: https://github.com/namaAnda/sm_fixed
+# File project Anda sudah online
+# GitHub Actions otomatis berjalan di tab "Actions"
+# ============================================================
+
+# ============================================================
+# PERINTAH UNTUK UPDATE SELANJUTNYA
+# Setiap kali ada perubahan kode, jalankan ini:
+# ============================================================
+
+git add .
+git commit -m "update: deskripsi perubahan Anda"
+git push
